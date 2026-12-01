@@ -1,11 +1,9 @@
 {
   "slug": "maru",
-  "run_id": "20261109-0131",
-  "started_at": "2026-11-09T08:20:03",
+  "run_id": "20261201-0203",
+  "started_at": "2026-12-01T02:03:22",
   "current_stage": "S1",
-  "completed_stages": [
-    "S5"
-  ],
+  "completed_stages": [],
   "stage_outputs": {},
   "source_hashes": {
     "SRC-00": null,
